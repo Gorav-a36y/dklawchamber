@@ -1,0 +1,41 @@
+# DK LAW CHAMBER - robots.txt
+# Everyone is welcome, including Google, Bing and AI search bots.
+
+User-agent: *
+Allow: /
+
+# AI search and answer engines (allowed on purpose)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://gorav-a36y.github.io/dklawchamber/sitemap.xml
